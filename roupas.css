@@ -1,0 +1,238 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 20px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.busca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.busca input {
+    padding: 10px 20px; 
+    font-size: 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 250px;
+}
+
+.busca button {
+    padding: 10px 30px;
+    font-size: 25px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #FF751F;
+    color: black;
+    font-weight: bold;
+}
+
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.paginas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: -10px;
+    margin-bottom: 50px;
+}
+
+.paginas a {
+    background-color: #FF751F;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 30px;
+    transition: 0.2s ease-in-out; 
+}
+
+.paginas a:hover {
+    transform: scale(1.15);
+    color: white;
+}
+
+.logo {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.icones {
+    display: flex;
+    gap: 30px;
+    margin-left: auto;
+    margin-right: 100px;
+}
+
+.icones img {
+    width: 100px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.icones img:hover {
+    transform: scale(1.1);
+}
+
+h2 {
+    text-align: center;
+    margin: 40px 0;
+    color: #FF751F;
+    font-size: 70px;
+}
+
+hr{
+    border: none;             
+    height: 3px;              
+    background-color: #FF751F; 
+}
+
+
+.produtos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.linha {
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+}
+
+.linha figure {
+    width: 250px;
+    height: 300px; /* altura fixa */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s; 
+}
+
+.linha figure:hover {
+    transform: scale(1.1); 
+}
+
+.linha figure img {
+    max-width: 100%;
+    max-height: 250px; 
+    object-fit: contain; 
+    border-radius: 15px;
+    transition: transform 0.2s; 
+}
+
+.linha figure:hover img {
+    transform: scale(1.05);
+}
+
+.linha figure figcaption {
+    margin-top: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.linha figure .preco {
+    margin-top: 3px;
+    font-weight: bold;
+    color: #e74c3c;
+    text-align: center;
+}
+
+.rodape {
+    margin-top: 60px;
+    background: #0a0a0a;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 3px solid #FF751F;
+}
+
+.rodape h3 {
+    color: #FF751F;
+    margin: 0;
+    font-size: 28px;
+}
+
+.rodape p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #ccc;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+.links a:hover {
+    color: #FF751F;
+}
+
+.redes {
+    text-align: center;
+}
+
+.redes img {
+    width: 35px;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.redes img:hover {
+    transform: scale(1.1);
+}
+
+.redes img.tiktok {
+    width: 45px;   
+    height: auto;
+}
+

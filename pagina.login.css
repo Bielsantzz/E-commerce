@@ -1,0 +1,58 @@
+body{
+    background: black;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.titulo_principal{
+    color: white;
+    margin-bottom: 15px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #FF751F;
+    width: 450px;
+    padding: 40px;
+    border-radius: 10px;
+    border: 3px solid white;
+    align-items: center; 
+}
+
+
+label{
+    color: black;
+}
+
+input{
+    background: black;
+    color: white;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    width: 200px;
+    margin: 15px auto 0 auto; 
+}
+
+button{
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 150px;
+    border-radius: 15px;
+    cursor: pointer;
+    margin: 15px auto 0 auto; 
+}
+
+button:hover{
+    background: gray;
+    transition: .2s;
+}

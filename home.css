@@ -1,0 +1,244 @@
+/* ===== CONFIG BASE ===== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 20px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.logo {
+    width: 350px;
+    max-width: 100%;
+    cursor: pointer;
+}
+
+/* ===== BUSCA ===== */
+.busca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.busca input {
+    padding: 10px 20px; 
+    font-size: 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 250px;
+}
+
+.busca button {
+    padding: 10px 30px;
+    font-size: 25px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #FF751F;
+    color: black;
+    font-weight: bold;
+}
+
+/* ===== LOGIN / CADASTRO ===== */
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== ÍCONES ===== */
+.icones {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.icones img {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* ===== NAV ===== */
+.paginas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: -5px;
+    margin-bottom: 40px;
+}
+
+.paginas a {
+    background-color: #FF751F;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 25px;
+    transition: 0.2s;
+}
+
+.paginas a:hover {
+    transform: scale(1.15);
+    color: white;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    border-top: 3px solid #FF751F;
+    border-bottom: 3px solid #FF751F;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .7;
+}
+
+.banner h2 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 45px;
+    color: #FF751F;
+    text-shadow: 4px 4px 4px black;
+}
+
+/* ===== SEPARADOR ===== */
+hr {
+    border: none;
+    height: 3px;
+    background-color: #FF751F;
+    margin: 40px 0;
+}
+
+/* ===== TÍTULOS ===== */
+.qualfiltro {
+    text-align: center;
+    font-size: 40px;
+    color: #FF751F;
+    margin-bottom: 40px;
+}
+
+/* ===== CATEGORIAS & PRODUTOS ===== */
+.categoria {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.cardCategoria {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    width: 220px;
+    display: block;
+}
+
+.cardCategoria figure {
+    margin: 0;
+}
+
+.cardCategoria img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #FF751F;
+    transition: transform .3s;
+}
+
+.cardCategoria img:hover {
+    transform: scale(1.08);
+}
+
+.cardCategoria p {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.preco {
+    color: #e74c3c;
+    margin-top: 6px;
+    font-size: 18px;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    background: #0a0a0a;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+    border-top: 3px solid #FF751F;
+    margin-top: 70px;
+}
+
+.rodape h3 {
+    color: #FF751F;
+}
+
+.rodape p {
+    color: #ccc;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.links a:hover {
+    color: #FF751F;
+}
+
+.redes {
+    text-align: center;
+}
+
+.redes img {
+    width: 35px;
+    margin: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.redes img:hover {
+    transform: scale(1.1);
+}
+
+.redes .tiktok {
+    width: 45px;
+}

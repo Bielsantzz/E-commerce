@@ -1,0 +1,219 @@
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+.qualfiltro {
+    text-align: center;
+    margin: 40px 0 10px;
+    color: #FF751F;
+    font-size: 50px;
+}
+
+/* ===== HEADER ===== */
+header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 20px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.logo {
+    width: 350px;
+    max-width: 100%;
+    cursor: pointer;
+}
+
+/* ===== BUSCA ===== */
+.busca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.busca input {
+    padding: 10px 20px; 
+    font-size: 15px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    width: 250px;
+}
+
+.busca button {
+    padding: 10px 30px;
+    font-size: 25px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #FF751F;
+    color: black;
+    font-weight: bold;
+}
+
+/* ===== LOGIN ===== */
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ===== ÍCONES ===== */
+.icones {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.icones img {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* ===== NAV ===== */
+.paginas {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: -5px;
+    margin-bottom: 40px;
+}
+
+.paginas a {
+    background-color: #FF751F;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 25px;
+    transition: 0.2s ease-in-out;
+}
+
+.paginas a:hover {
+    transform: scale(1.15);
+    color: white;
+}
+
+/* ===== HR ===== */
+hr {
+    border: none;
+    border-top: 2px solid #FF751F;
+    width: 100%;
+    margin: 30px 0;
+    border-radius: 25px;
+}
+
+/* ===== CATEGORIAS ===== */
+.categoria {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+    margin: 40px auto 80px;
+}
+
+.cardCategoria {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    width: 220px;
+    transition: 0.3s;
+}
+
+.cardCategoria figure {
+    margin: 0;
+}
+
+.cardCategoria img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #FF751F;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cardCategoria img:hover {
+    transform: scale(1.08);
+}
+
+.cardCategoria p {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ===== FOOTER ===== */
+.rodape {
+    margin-top: 40px;
+    background: #0a0a0a;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 3px solid #FF751F;
+}
+
+.rodape h3 {
+    color: #FF751F;
+    margin: 0;
+    font-size: 28px;
+}
+
+.rodape p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #ccc;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.2s;
+}
+
+.links a:hover {
+    color: #FF751F;
+}
+
+.redes {
+    text-align: center;
+}
+
+.redes img {
+    width: 35px;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.redes img:hover {
+    transform: scale(1.1);
+}
+
+.redes img.tiktok {
+    width: 45px;
+}
